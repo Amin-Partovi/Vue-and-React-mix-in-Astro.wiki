@@ -3,7 +3,7 @@
 ## How to run?
 `npm run dev`  
 
-## Tech Stacks
+## Tech Stack
 **Astro, React, Vue, SCSS**  
 
 ## About the Project
